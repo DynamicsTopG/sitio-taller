@@ -7,7 +7,7 @@ img/post-NN.jpg (next free number) and prints the full caption, ready for someon
 
 Run:  python scripts/ig_fetch.py && python scripts/ig_new.py
 """
-import json, os, re, urllib.request
+import json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS = os.path.join(ROOT, "scripts", "clop_posts.json")
@@ -15,6 +15,8 @@ INDEX = os.path.join(ROOT, "index.html")
 IMG = os.path.join(ROOT, "img")
 
 def main():
+    # Captions carry emoji; the Windows console's default encoding can't print them.
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     with open(POSTS, encoding="utf-8") as f:
         posts = json.load(f)
     with open(INDEX, encoding="utf-8") as f:

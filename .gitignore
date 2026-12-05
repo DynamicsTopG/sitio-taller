@@ -5,3 +5,7 @@ CLOP-form-to-site-spec.md
 index-v1-backup.html
 .claude/
 instagram/
+__pycache__/
+# Los originales de las ilustraciones y las maquetas se quedan en este ordenador (95 MB):
+# la web publica todo lo que hay en el repositorio.
+design/

@@ -1,5 +1,62 @@
 [
   {
+    "submitted": "2026-11-26T12:00:00",
+    "name": "Organizador de costura «El jardín de la abuela»",
+    "slug": "organizador-costura-el-jardin-de-la-abuela",
+    "description": "«Hemos querido unir lo tradicional con la delicadeza del appliqué.» Organizador de costura con un interior pensado para tener tus herramientas siempre a mano. Un diseño propio que verá la luz muy pronto en el n.º 88 de la revista Patchwork Secrets.",
+    "image": "img/post-20.jpg",
+    "alt": "Organizador de costura de patchwork en tela gris con un pájaro azul de lunares, una maceta y flores de hexágonos aplicadas, sobre unos escalones de piedra",
+    "status": "Por encargo",
+    "price": null,
+    "instagram": "https://www.instagram.com/p/DgMp5NktU55/",
+    "order": null,
+    "name_en": "Sewing organiser «El jardín de la abuela»",
+    "description_en": "“We wanted to bring together the traditional and the delicacy of appliqué.” A sewing organiser with an inside designed to keep your tools always at hand. Our own design, coming very soon in issue 88 of Patchwork Secrets magazine."
+  },
+  {
+    "submitted": "2026-10-17T12:00:00",
+    "name": "Funda de portátil «Vichy Rosa»",
+    "slug": "funda-portatil-vichy-rosa",
+    "description": "«¡Por fin mi portátil tiene la casa que se merece!» Cuadro vichy rosa con dos corazones en azul y un lazo floral reversible. Protege tu ordenador con estilo y originalidad.",
+    "image": "img/post-17.jpg",
+    "alt": "Funda de portátil de patchwork en cuadro vichy rosa con lazo de tela floral, sobre un portátil azul marino",
+    "status": "Por encargo",
+    "price": null,
+    "instagram": "https://www.instagram.com/p/DemdUAMjYXt/",
+    "order": null,
+    "name_en": "Laptop sleeve «Vichy Rosa»",
+    "description_en": "“At last my laptop has the home it deserves!” Pink gingham with two blue hearts and a reversible floral bow. Protect your computer with style and originality.",
+    "focus": "50% 55%"
+  },
+  {
+    "submitted": "2026-10-06T12:00:00",
+    "name": "Bolso «Dulzura»",
+    "slug": "bolso-dulzura",
+    "description": "«Hay bolsos que transmiten cariño desde la primera vista.» Tote con una ilustración súper tierna, enmarcado de triángulos de colores (flying geese) y forro de vichy rosa. Para tus labores, tus libros o todo lo necesario del día a día.",
+    "image": "img/post-18.jpg",
+    "alt": "Bolso tote de patchwork con triángulos flying geese de colores, ilustración de una niña de pelo morado y forro de vichy rosa",
+    "status": "Por encargo",
+    "price": null,
+    "instagram": "https://www.instagram.com/p/DeKMNjVjbmC/",
+    "order": null,
+    "name_en": "Tote «Dulzura»",
+    "description_en": "“Some bags radiate warmth at first sight.” A tote with a sweet illustration, a frame of colourful flying-geese triangles and a pink gingham lining. For your sewing, your books or everything you need day to day."
+  },
+  {
+    "submitted": "2026-09-03T12:00:00",
+    "name": "Funda de libro «Erasmus»",
+    "slug": "funda-libro-erasmus",
+    "description": "«Historias que viajan lejos.» Funda de libro con bolsillo exterior para el móvil y las gafas e interior acolchado bien mullidito, lista para proteger tus lecturas en cada viaje. Se personaliza con las telas que elijas.",
+    "image": "img/post-19.jpg",
+    "alt": "Funda de libro de patchwork en cuadros granate con un libro, unas gafas y un móvil asomando, sobre una mesa de madera",
+    "status": "Por encargo",
+    "price": null,
+    "instagram": "https://www.instagram.com/p/Dc0joYmjYku/",
+    "order": null,
+    "name_en": "Book sleeve «Erasmus»",
+    "description_en": "“Stories that travel far.” A book sleeve with an outer pocket for your phone and glasses and a soft padded inside, ready to protect your reading on every trip. Made with the fabrics you choose."
+  },
+  {
     "submitted": "2026-08-16T12:00:00",
     "name": "Bolso «Rocío Chico»",
     "slug": "bolso-rocio-chico",
@@ -39,7 +96,8 @@
     "instagram": "https://www.instagram.com/p/DbpzQa5Nqmc/",
     "order": null,
     "name_en": "Bag «Log Cabin»",
-    "description_en": "“The classic Log Cabin block reinvented as a one-of-a-kind bag. Earth tones, greens and burgundies that pair perfectly with the quilted striped fabric.” Leather handles and a metal clasp."
+    "description_en": "“The classic Log Cabin block reinvented as a one-of-a-kind bag. Earth tones, greens and burgundies that pair perfectly with the quilted striped fabric.” Leather handles and a metal clasp.",
+    "focus": "50% 62%"
   },
   {
     "submitted": "2026-08-01T12:00:00",
@@ -53,7 +111,8 @@
     "instagram": "https://www.instagram.com/p/DbfgywVNeqt/",
     "order": null,
     "name_en": "Mini bags «Pequeños Tesoros»",
-    "description_en": "“Little treasures for their big adventures. Quilted to be extra soft, with a pink polka-dot flap, heart buttons and that unicorn fabric that is pure magic for the little ones.” Made to their size."
+    "description_en": "“Little treasures for their big adventures. Quilted to be extra soft, with a pink polka-dot flap, heart buttons and that unicorn fabric that is pure magic for the little ones.” Made to their size.",
+    "focus": "50% 78%"
   },
   {
     "submitted": "2026-06-29T12:00:00",
@@ -115,7 +174,7 @@
     "submitted": "2026-05-28T12:00:00",
     "name": "Bolso «Pájaros»",
     "slug": "bolso-pajaros",
-    "description": "«Un deseo de unir mundos distintos que comparten el mismo corazón artesanal.» Pintura en tela —pájaros de colores vibrantes— sobre patchwork: un viaje de texturas y técnicas.",
+    "description": "«Un deseo de unir mundos distintos que comparten el mismo corazón artesanal.» Pintura en tela, con pájaros de colores vibrantes, sobre patchwork: un viaje de texturas y técnicas.",
     "image": "img/post-05.jpg",
     "alt": "Bolso tote de patchwork con pájaros y tulipán pintados a mano estilo folk",
     "status": "Pieza única",
@@ -123,7 +182,7 @@
     "instagram": "https://www.instagram.com/p/DWcHRPNDVja/",
     "order": null,
     "name_en": "Tote «Pájaros»",
-    "description_en": "“A wish to bring together worlds that seem different but share the same handmade heart.” Painting on fabric — birds in vibrant colours — over patchwork: a journey of textures and techniques."
+    "description_en": "“A wish to bring together worlds that seem different but share the same handmade heart.” Painting on fabric, with birds in vibrant colours, over patchwork: a journey of textures and techniques."
   },
   {
     "submitted": "2026-05-18T12:00:00",
@@ -213,7 +272,7 @@
     "submitted": "2026-03-18T12:00:00",
     "name": "Bolso «Denim Vintage»",
     "slug": "bolso-denim-vintage",
-    "description": "«Cuando el denim vintage se convierte en arte. Hecho a mano, con historia y con alma. Pieza única — porque tú también lo eres.» Boquilla vintage y cadena metálica.",
+    "description": "«Cuando el denim vintage se convierte en arte. Hecho a mano, con historia y con alma. Pieza única, porque tú también lo eres.» Boquilla vintage y cadena metálica.",
     "image": "img/post-12.jpg",
     "alt": "Bolso de boquilla vintage hecho con denim reciclado y cadena metálica",
     "status": "Pieza única",
@@ -221,6 +280,6 @@
     "instagram": "https://www.instagram.com/p/DSS0CkDjUhc/",
     "order": null,
     "name_en": "Bag «Denim Vintage»",
-    "description_en": "“When vintage denim becomes art. Handmade, with history and soul. A one-of-a-kind piece — because so are you.” Vintage clasp and metal chain."
+    "description_en": "“When vintage denim becomes art. Handmade, with history and soul. A one-of-a-kind piece, because so are you.” Vintage clasp and metal chain."
   }
 ]
