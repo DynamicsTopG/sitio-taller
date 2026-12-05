@@ -1873,3 +1873,7 @@ body::before{content:none}
 .process-head p,.section-intro p,.workshop-side p,.transfer-desc,.story-copy p,.values li p,.faq-intro p,.faq-item p,.contact-intro>p,
 .form-sub,#form-note,#detail-description,.detail-help{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;text-wrap:wrap}
 @media (max-width:820px){.step-copy p{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;text-wrap:wrap}}
+/* ===== los patrones aún no se venden (dueña, 2026-12-05: son maquetas): «Próximamente» donde iba el precio y un mensaje donde iba el
+   pago. Enlace a la página de privacidad bajo el formulario ===== */
+.pattern-price strong.soon{font:500 15px/1.2 var(--sans);letter-spacing:.02em;color:var(--raspberry);white-space:nowrap}
+.form-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
