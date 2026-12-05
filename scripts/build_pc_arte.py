@@ -108,6 +108,34 @@ def towall(im, box, flat):
     return Image.fromarray(np.clip(a * (1 + (np.asarray(flat, np.float32) / ref - 1) * w), 0, 255).round().astype(np.uint8))
 
 
+SQUASH = (2048 / 388) / 3      # the two generated bands were painted 3:1 and saved 2048x388: flattened by this much
+BANDS = {"banda-encargo": (1200, 40), "banda-transfers": (1000, 22)}   # where the things start (x), first row kept (y)
+
+
+def unsquash(im, x0, y0, s=.70):
+    """Give a flattened band its true proportions back and keep its 2048x388 shape. The part with the things
+    (x0 to the right edge) is drawn at one scale in both directions (s across, s * SQUASH down), anchored to the
+    right edge; the plain pink on its left, with the stitched line, takes the same scale down and fills the
+    width that is left, so the line meets itself at the join. Rows y0.. of the band are kept."""
+    W, H = im.size
+    vy = s * SQUASH
+    join = W - (W - x0) * s
+    right = im.transform((W, H), Image.AFFINE, (1 / s, 0, W * (1 - 1 / s), 0, 1 / vy, y0), Image.BICUBIC)
+    left = im.transform((W, H), Image.AFFINE, (x0 / join, 0, 0, 0, 1 / vy, y0), Image.BICUBIC)
+    t = np.clip((np.arange(W) - (join - 30)) / 60, 0, 1)[None, :, None]
+    out = np.asarray(left, np.float32) * (1 - t) + np.asarray(right, np.float32) * t
+    return Image.fromarray(out.round().astype(np.uint8))
+
+
+def bands(ref_file):
+    """The two generated deep pink bands, at true proportions, their pink brought to the workshop band's pink."""
+    ref = np.median(np.asarray(Image.open(ref_file).convert("RGB").crop((200, 60, 1100, 200)), dtype=np.float32).reshape(-1, 3), axis=0)
+    for name, (x0, y0) in BANDS.items():
+        b = unsquash(Image.open(SRC / (name + ".png")).convert("RGB").resize((2048, 388), Image.LANCZOS), x0, y0)
+        towall(b, (200, 60, 1100, 200), ref).save(OUT / (name + ".jpg"), quality=88)
+        print("wrote %s.jpg" % name)
+
+
 def main():
     hero = Image.open(SRC / "pc-portada.png").convert("RGB")           # 2560x1280
     W, H = hero.size
@@ -203,12 +231,12 @@ def main():
 
     # two more deep pink bands in the manner of "Del taller a tus manos" (img/arte/taller.jpg): custom orders and
     # transfers. Their pink is brought to the workshop band's pink.
-    ref = np.median(np.asarray(Image.open(OUT / "taller.jpg").convert("RGB").crop((200, 60, 1100, 200)), dtype=np.float32).reshape(-1, 3), axis=0)
-    for name in ("banda-encargo", "banda-transfers"):
-        b = np.asarray(Image.open(SRC / (name + ".png")).convert("RGB").resize((2048, 388), Image.LANCZOS), dtype=np.float32)
-        towall(Image.fromarray(b.astype(np.uint8)), (200, 60, 1100, 200), ref).save(OUT / (name + ".jpg"), quality=88)
-        print("wrote %s.jpg" % name)
+    bands(OUT / "taller.jpg")
 
 
 if __name__ == "__main__":
-    main()
+    if "--bands" in sys.argv:          # only the two bands:  python scripts/build_pc_arte.py --bands
+        OUT, SRC = ROOT / "img" / "arte", ROOT / "design"
+        bands(OUT / "taller.jpg")
+    else:
+        main()

@@ -110,7 +110,7 @@
     "v3-h":"Exclusivity",
     "v3-p":"The fabrics in your piece aren’t repeated in any other.",
     "con-h2":"Let’s talk fabrics.",
-    "con-p":"Want to reserve a piece or order a custom one? The quickest way is to message us on Instagram. If you prefer, use this form.",
+    "con-p":"Want to reserve a piece or order a custom one? The quickest way is to message us on WhatsApp or Instagram. If you prefer, use this form.",
     "con-dm":"Direct message",
     "con-mail":"Email",
     "form-h3":"Write to us",
@@ -118,7 +118,7 @@
     "form-name":"Name",
     "form-mail":"Email",
     "form-msg":"Message",
-    "form-send":"Send message",
+    "form-send":"Send by email", "form-wa":"Send on WhatsApp",
     "form-note":"Your message reaches our inbox and we only use it to reply to you. <a href='privacidad.html'>Privacy</a>.",
     "foot-1":"© 2026 CLOP Patchwork · Textile design studio · Spain",
     "foot-2":"CLOP · Handmade, scrap by scrap."
@@ -768,6 +768,13 @@
     en:{ sending:"Sending…", ok:"Message sent. We’ll get back to you very soon.",
          err:"It couldn’t be sent. Try again or message us on Instagram: @clop_patchwork." }
   };
+  /* el mismo mensaje, por WhatsApp: abre el chat del taller con el texto ya escrito (no hace falta el correo) */
+  document.getElementById("form-wa").addEventListener("click", function(){
+    var msg = document.getElementById("f-msg"), name = document.getElementById("f-name").value.trim();
+    if (!msg.value.trim()) { msg.reportValidity(); msg.focus(); return; }
+    var hello = current === "en" ? (name ? "Hi! I'm " + name + ". " : "Hi! ") : (name ? "¡Hola! Soy " + name + ". " : "¡Hola! ");
+    window.open("https://wa.me/34686422232?text=" + encodeURIComponent(hello + msg.value.trim()), "_blank", "noopener");
+  });
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var t = FORM_MSG[current];
