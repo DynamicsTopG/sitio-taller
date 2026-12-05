@@ -14,6 +14,10 @@
 <style>
 /* página de texto: la misma pared, el mismo rosa y las mismas letras que la tienda */
 html.js:lang(es) [data-lang="en"],html.js:lang(en) [data-lang="es"]{display:none}
+/* js/cookies.js pone la clase cookies-on solo cuando hay un identificador de Analytics */
+.with-cookies{display:none}
+html.cookies-on .with-cookies{display:block}
+html.cookies-on .no-cookies{display:none}
 .legal-bar{display:flex;align-items:center;gap:14px;max-width:1180px;margin:0 auto;padding:10px 5%}
 .legal-bar .brand{display:block;margin-right:auto}
 .legal-bar .brand img{display:block;width:118px;height:auto}
@@ -33,6 +37,7 @@ html.js:lang(es) [data-lang="en"],html.js:lang(en) [data-lang="es"]{display:none
 .legal .date{margin-top:34px;padding-top:16px;border-top:1px solid #b90e4626;font:14px/1.5 var(--sans);color:#5d463d;text-align:start}
 .legal-foot{max-width:68ch;margin:0 auto;padding:0 5% calc(40px + env(safe-area-inset-bottom));text-align:center;font:15px/1.5 var(--sans);color:#B90E46}
 .legal-foot a{display:inline-flex;align-items:center;min-height:44px}
+.legal-foot .cookie-open{display:block;margin:0 auto;min-height:44px;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:599px){
   .legal{margin:8px 12px 40px;padding:26px 20px 30px;border-radius:18px}
   .legal .lead{font-size:17px}
@@ -74,8 +79,15 @@ document.documentElement.className = "js";
   <p>No vendemos tus datos ni se los damos a nadie para sus propios fines. Para el correo, el formulario, el alojamiento de la web, los cobros y los envíos nos apoyamos en servicios de otras empresas, algunas de fuera de la Unión Europea, que solo reciben los datos que necesitan para hacer su parte.</p>
 
   <h2>Lo que esta web no hace</h2>
-  <p>No usa cookies, ni herramientas de medición, ni publicidad. Las letras y las imágenes salen de la propia web, sin llamadas a otras empresas. Como en cualquier web, el alojamiento registra la dirección IP de cada visita por motivos de seguridad.</p>
+  <p class="no-cookies">No usa cookies, ni herramientas de medición, ni publicidad. Las letras y las imágenes salen de la propia web, sin llamadas a otras empresas. Como en cualquier web, el alojamiento registra la dirección IP de cada visita por motivos de seguridad.</p>
+  <p class="with-cookies">No lleva publicidad, y las letras y las imágenes salen de la propia web. Como en cualquier web, el alojamiento registra la dirección IP de cada visita por motivos de seguridad.</p>
   <p>Para funcionar, guarda tres cosas en tu propio navegador: el idioma que eliges, tus piezas favoritas y el pedido que estás preparando. No salen de tu dispositivo.</p>
+
+  <div class="with-cookies" id="cookies">
+  <h2>Cookies</h2>
+  <p>Solo con tu permiso, esta web usa Google Analytics para contar las visitas y saber qué secciones se miran. No nos dice quién eres. Si aceptas, Google guarda en tu navegador dos cookies, _ga y otra que empieza por _ga_, durante dos años como máximo, y recibe datos de tu visita, como las páginas que ves, el tipo de dispositivo y la zona aproximada desde la que entras.</p>
+  <p>Puedes aceptar o rechazar en el aviso, y cambiar de idea cuando quieras con el botón «Cookies» del pie de esta página. Tu respuesta se guarda un año en tu navegador para no preguntarte en cada visita.</p>
+  </div>
 
   <h2>Por qué podemos usarlos y cuánto tiempo</h2>
   <p>Usamos tus datos porque tú nos escribes y nos pides una respuesta, y, si compras, porque hacen falta para atender tu pedido. Los guardamos mientras nos sirvan para atenderte, y los de un pedido, el tiempo que nos obligue la ley.</p>
@@ -106,8 +118,15 @@ document.documentElement.className = "js";
   <p>We do not sell your data or hand it to anyone for their own purposes. For email, the form, hosting, payments and delivery we rely on services run by other companies, some of them outside the European Union, which only receive the data they need to do their part.</p>
 
   <h2>What this website does not do</h2>
-  <p>It uses no cookies, no measuring tools and no advertising. The fonts and pictures come from the website itself, with no calls to other companies. As with any website, the hosting service logs the IP address of each visit for security reasons.</p>
+  <p class="no-cookies">It uses no cookies, no measuring tools and no advertising. The fonts and pictures come from the website itself, with no calls to other companies. As with any website, the hosting service logs the IP address of each visit for security reasons.</p>
+  <p class="with-cookies">It carries no advertising, and the fonts and pictures come from the website itself. As with any website, the hosting service logs the IP address of each visit for security reasons.</p>
   <p>To work, it keeps three things in your own browser: the language you choose, your favourite pieces and the order you are preparing. They do not leave your device.</p>
+
+  <div class="with-cookies" id="cookies-en">
+  <h2>Cookies</h2>
+  <p>Only with your permission, this website uses Google Analytics to count visits and see which sections people look at. It does not tell us who you are. If you accept, Google keeps two cookies in your browser, _ga and another whose name starts with _ga_, for two years at most, and receives data about your visit, such as the pages you see, the kind of device and the approximate area you are visiting from.</p>
+  <p>You can accept or reject in the notice, and change your mind whenever you like with the “Cookies” button at the foot of this page. Your answer is kept in your browser for one year, so we do not ask on every visit.</p>
+  </div>
 
   <h2>Why we may use it, and for how long</h2>
   <p>We use your data because you write to us and ask for a reply and, if you buy, because it is needed to handle your order. We keep it for as long as it helps us look after you, and order details for as long as the law requires.</p>
@@ -125,6 +144,7 @@ document.documentElement.className = "js";
 
 <footer class="legal-foot">
   <a href="./"><span data-lang="es">CLOP · Hecho a mano, retal a retal.</span><span data-lang="en" lang="en">CLOP · Handmade, scrap by scrap.</span></a>
+  <button type="button" class="cookie-open" hidden>Cookies</button>
 </footer>
 
 <script>
@@ -145,5 +165,6 @@ document.documentElement.className = "js";
   });
 })();
 </script>
+<script src="js/cookies.js"></script>
 </body>
 </html>
